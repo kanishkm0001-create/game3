@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>G1067: Cryo Metronome</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <canvas id="game-canvas" aria-label="G1067: Cryo Metronome game canvas"></canvas>
+    <div id="ui-layer" aria-live="polite">
+      <div id="title-overlay" class="overlay visible">
+        <div class="eyebrow">SECTOR G-1067 // CRYO VAULT</div>
+        <h1>CRYO METRONOME</h1>
+        <p class="subtitle">Stabilize the core. Stay on the pulse.</p>
+        <button id="btn-start" type="button">INITIALIZE</button>
+        <div class="controls-hint">
+          <span><kbd>SPACE</kbd> / <kbd>ENTER</kbd> START</span>
+          <span><kbd>P</kbd> / <kbd>ESC</kbd> PAUSE</span>
+          <span><kbd>R</kbd> RESET</span>
+        </div>
+      </div>
+
+      <div id="pause-overlay" class="overlay">
+        <div class="eyebrow">SYSTEM SUSPENDED</div>
+        <h2>PAUSED</h2>
+        <div class="button-row">
+          <button id="btn-resume" type="button">RESUME</button>
+          <button id="btn-restart" type="button" class="secondary">RESET</button>
+        </div>
+      </div>
+
+      <div id="gameover-overlay" class="overlay">
+        <div class="eyebrow">THERMAL BREACH</div>
+        <h2>CORE LOST</h2>
+        <p class="subtitle">Metronome synchronization failed.</p>
+        <button id="btn-retry" type="button">RE-INITIALIZE</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/state.js"></script>
+  <script src="js/environment.js"></script>
+  <script src="js/renderer.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>
